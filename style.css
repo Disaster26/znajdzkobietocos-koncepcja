@@ -57,7 +57,7 @@ p{margin:0 0 1em}
  .hero::after{background:linear-gradient(90deg,rgba(7,52,46,.9) 0%,rgba(7,52,46,.78) 30%,rgba(7,52,46,.35) 52%,rgba(7,52,46,0) 70%)}
  .hero-in{padding:28px 0}
 }
-@media (max-width:899px){.hero>picture img{height:68%;object-position:62% 45%}}
+@media (max-width:899px){.hero>picture img{height:68%;object-position:50% 40%}}
 
 /* petla - motyw z logo: linia drogi zawiazana w nieskonczonosc */
 .petla{display:flex;align-items:center;gap:0;color:var(--t);margin:0 auto 28px;width:var(--w)}

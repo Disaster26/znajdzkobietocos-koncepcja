@@ -11,8 +11,9 @@
 <link rel="icon" type="image/svg+xml" href="ikona.svg">
 <link rel="preload" href="fonts/dmserif-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" type="image/webp" imagesrcset="foto/hero-640.webp 640w, foto/hero-1024.webp 1024w, foto/hero-1600.webp 1600w, foto/hero-2000.webp 2000w, foto/hero-2560.webp 2560w, foto/hero-3200.webp 3200w" imagesizes="(max-width:899px) 230vw, 100vw" fetchpriority="high">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="preload" as="image" type="image/webp" media="(max-width:899px)" imagesrcset="foto/hero-m-480.webp 480w, foto/hero-m-800.webp 800w, foto/hero-m-1100.webp 1100w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" media="(min-width:900px)" imagesrcset="foto/hero-640.webp 640w, foto/hero-1024.webp 1024w, foto/hero-1600.webp 1600w, foto/hero-2000.webp 2000w, foto/hero-2560.webp 2560w, foto/hero-3200.webp 3200w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="style.css?v=8">
 {{BADGE_STYLE}}
 </head>
 <body>
@@ -35,7 +36,7 @@
 
 <main id="tresc">
 <section class="hero" id="start">
-<picture><img src="foto/hero-1600.webp" srcset="foto/hero-640.webp 640w, foto/hero-1024.webp 1024w, foto/hero-1600.webp 1600w, foto/hero-2000.webp 2000w, foto/hero-2560.webp 2560w, foto/hero-3200.webp 3200w" sizes="(max-width:899px) 230vw, 100vw" width="3200" height="1719" alt="Uczestniczki warsztatów ćwiczą na matach na łące w Łąkowym Zakątku" fetchpriority="high" decoding="async"></picture>
+<picture><source media="(max-width:899px)" srcset="foto/hero-m-480.webp 480w, foto/hero-m-800.webp 800w, foto/hero-m-1100.webp 1100w" sizes="100vw"><img src="foto/hero-1600.webp" srcset="foto/hero-640.webp 640w, foto/hero-1024.webp 1024w, foto/hero-1600.webp 1600w, foto/hero-2000.webp 2000w, foto/hero-2560.webp 2560w, foto/hero-3200.webp 3200w" sizes="100vw" width="3200" height="1719" alt="Uczestniczki warsztatów ćwiczą na matach na łące w Łąkowym Zakątku" fetchpriority="high" decoding="async"></picture>
 <div class="hero-in">
 <h1>Warsztaty dla kobiet w&nbsp;Łąkowym Zakątku pod Grójcem</h1>
 <p class="lead">Znajdź z nami To Coś, co Cię uszczęśliwi. Ruch, oddech, twórcze zajęcia i dobry czas w gronie otwartych, akceptujących kobiet.</p>
