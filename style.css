@@ -45,7 +45,7 @@ p{margin:0 0 1em}
 /* pierwszy ekran */
 .hero{position:relative;min-height:calc(100svh - var(--hh));display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--deep)}
 .hero>picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 55%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,74,66,0) 22%,rgba(11,74,66,.5) 40%,rgba(11,74,66,.88) 54%,#0B4A42 64%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,74,66,0) 12%,rgba(11,74,66,.6) 32%,rgba(11,74,66,.9) 48%,#0B4A42 62%)}
 .hero-in{position:relative;z-index:2;width:var(--w);margin:0 auto;padding:24px 0 clamp(20px,4.5svh,72px)}
 .hero h1{color:#fff;font-size:clamp(28px,min(2.7vw + 18px,6.6svh),68px);max-width:17ch;text-wrap:balance;text-shadow:0 1px 18px rgba(0,30,26,.25)}
 .hero .lead{font-size:clamp(16px,min(.5vw + 15px,2.6svh),22px);max-width:44ch;margin:clamp(14px,2.2svh,24px) 0 clamp(24px,3.6svh,36px);color:#F2FAF8}
